@@ -43,7 +43,7 @@ CHANNEL_ID = os.getenv("CHANNEL_ID", "@syraxapp")
 CHANNEL_URL = os.getenv("CHANNEL_URL", "https://t.me/syraxapp")
 SUPPORT_URL = os.getenv("SUPPORT_URL", "https://t.me/syraxapp")
 MINIAPP_URL = os.getenv("MINIAPP_URL", "https://syrax-app.github.io/SYRAX-MINI-APP/")
-PARTNER_LINK = os.getenv("PARTNER_LINK", "https://one-vv9312.com/casino/list?open=register&p=qhz7")
+PARTNER_LINK = os.getenv("PARTNER_LINK", "https://r1iqpj.life/?open=register&p=qhz7")
 PROMO_CODE = os.getenv("PROMO_CODE", "SYRAX")
 ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit()}
 DATABASE_URL = os.getenv("DATABASE_URL", "")
